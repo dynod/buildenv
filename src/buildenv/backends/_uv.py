@@ -84,6 +84,7 @@ class UvProjectBackend(_CommonUvImpl, MutableEnvBackend):
                 "--no-annotate",
                 "--no-emit-local",
                 "--no-header",
+                "--all-extras",
                 "--output-file",
                 str(output_file),
             ]
