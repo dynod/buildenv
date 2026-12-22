@@ -105,4 +105,4 @@ class UvxBackend(_CommonUvImpl, EnvBackendWithRequirements):
     @property
     def run_wrapper(self) -> str:
         # Use uvx wrapper
-        return "uvx --with requirements.txt"
+        return "uvx --with-requirements requirements.txt"
